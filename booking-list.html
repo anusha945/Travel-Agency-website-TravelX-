@@ -1,0 +1,35 @@
+  
+
+   <!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+<title>Bookings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <body class="list-bg">
+
+<h1 class="page-title">Booking List📋</h1>
+
+<div id="list"></div>
+
+<script>
+let data = JSON.parse(localStorage.getItem("bookings")) || [];
+
+let list = document.getElementById("list");
+
+data.forEach(b => {
+    list.innerHTML += `
+        <div class="card">
+            <h3>${b.name}</h3>
+            <p>${b.destination}</p>
+            <p>₹${b.price}</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

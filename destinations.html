@@ -1,0 +1,78 @@
+ 
+ 
+ <!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+<title>Destinations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="banner" style="background:url('https://wallpaperaccess.com/full/5745264.png');">
+<h1 class="page-title">Explore Destinations🌍</h1>
+</div>
+
+<div class="cards" onclick="showPlaces(place)">
+<div id="placesbox" class="hidden"></div>
+<div class="cards">
+
+    <div class="card" onclick="showPlaces('goa')">
+        <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <h3 class="img-text">Goa</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('maldives')">
+        <div class="img-box">
+            <img src="https://www.fodors.com/wp-content/uploads/2019/01/Maldives2.gif">
+            <h3 class="img-text">Maldives</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('agra')">
+        <div class="img-box">
+            <img src="https://h2.gifposter.com/bingImages/TajMahalReflection_1920x1080.jpg">
+            <h3 class="img-text">Tajmahal</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('kerala')">
+        <div class="img-box">
+            <img src="https://www.dailyvanguard.com/wp-content/uploads/2019/10/The-Backwaters-and-Beaches-of-Kerala-e1571226562196.jpg">
+            <h3 class="img-text">Kerala</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('hyderabad')">
+        <div class="img-box">
+            <img src="https://d27k8xmh3cuzik.cloudfront.net/wp-content/uploads/2016/08/charminar-hyderabad.jpg">
+            <h3 class="img-text">Hyderabad</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('tamilnadu')">
+        <div class="img-box">
+            <img src="https://img.nayatrip.com/images/state/big/TAMIL-NADU.jpg">
+            <h3 class="img-text">Tamilnadu</h3>
+        </div>
+    </div>
+
+    <div class="card" onclick="showPlaces('kashmir')">
+        <div class="img-box">
+            <img src="https://www.todaystraveller.net/wp-content/uploads/2022/12/Sonmarg_-_Paradise-1024x683.jpg">
+            <h3 class="img-text">Jammu & Kashmir</h3>
+        </div>
+    </div>
+
+</div>
+
+<div id ="placesBox" class="hidden"></div>
+
+<script src="script.js"></script>
+
+
+</div>
+</body>
+</html>

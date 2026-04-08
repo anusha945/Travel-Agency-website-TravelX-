@@ -1,0 +1,68 @@
+ 
+
+ <!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+<title>Book Trip</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+ <body class="booking-bg">
+
+<div class="center-box">
+
+    <div class="booking-container">
+
+        <h2 class="title">✈ Book Your Trip</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name" placeholder="Full Name">
+
+            <input type="tel" id="phone" placeholder="Phone Number" maxlength="10" oninput="limitDigits(this)">
+
+            <select id="destination">
+                <option value="">Select Destination</option>
+                <option>Goa</option>
+                <option>Maldives</option>
+                <option>Tajmahal</option>
+                <option>Jammu & Kashmir</option>
+                <option>Kerala</option>
+                <option>Hyderabad</option>
+                <option>Tamilnadu</option>
+            </select>
+
+            <select id="package">
+                <option value="">Select Package</option>
+                <option value="10000">Basic - ₹10,000</option>
+                <option value="25000">Premium - ₹25,000</option>
+                <option value="50000">Luxury - ₹50,000</option>
+            </select>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+        <div id="resultBox" class="hidden"></div>
+
+        <div id="feedbackBox" class="hidden">
+            <h3>⭐Feedback</h3>
+            <select id="rating">
+                <option>5 ⭐</option>
+                <option>4 ⭐</option>
+                <option>3 ⭐</option>
+                <option>2 ⭐</option>
+                <option>1 ⭐</option>
+            </select>
+            <button onclick="submitFeedback()">Submit</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+

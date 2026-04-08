@@ -1,0 +1,53 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-bg">
+
+<h1 class="page-title">Contact Us 📞</h1>
+
+<div class="center-box">
+
+<div class="booking-container">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message" style="width:90%; padding:10px; border-radius:8px;"></textarea>
+
+<button onclick="sendMsg()">Send Message</button>
+
+</div>
+
+</div>
+
+<script>
+function sendMsg(){
+
+    let name = document.querySelector('input[type="text"]').value;
+    let email = document.querySelector('input[type="email"]').value;
+    let msg = document.querySelector('textarea').value;
+
+    if(name === "" || email === "" || msg === ""){
+        alert("⚠ Please fill all details!");
+        return;
+    }
+
+    if(!email.includes("@")){
+        alert("⚠ Enter valid email!");
+        return;
+    }
+
+    alert("✅ Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>

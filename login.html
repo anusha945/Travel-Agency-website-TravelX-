@@ -1,0 +1,51 @@
+  
+
+  <!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&family=Pacifico&display=swap" rel="stylesheet">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+<div class="center-box">
+<div class="booking-container">
+
+<h2>Login / Signup</h2>
+
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="signup()">Sign Up</button><br><br>
+<button onclick="login()">Login</button>
+
+</div>
+</div>
+
+<script>
+function signup(){
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+
+    localStorage.setItem("user", u);
+    localStorage.setItem("pass", p);
+
+    alert("Signup Success");
+}
+
+function login(){
+    let u = document.getElementById("user").value;
+    let p = document.getElementById("pass").value;
+
+    if(u === localStorage.getItem("user") && p === localStorage.getItem("pass")){
+        alert("Login Success");
+        window.location.href="index.html";
+    } else {
+        alert("Wrong details");
+    }
+}
+</script>
+
+</body>
+</html>
